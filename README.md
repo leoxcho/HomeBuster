@@ -1,6 +1,29 @@
-# HomeBuster 1.4.0
+<div align="center">
+
+<img src="docs/images/logo.png" width="160" alt="HomeBuster Logo">
+
+# HomeBuster
 
 **Your Media. Your Store. Your World.**
+
+![Version](https://img.shields.io/badge/Version-1.4.0-blue)
+![Platform](https://img.shields.io/badge/Platform-macOS-black)
+![Architecture](https://img.shields.io/badge/Architecture-Apple_Silicon-lightgrey)
+![Release](https://img.shields.io/badge/Release-Stable-green)
+
+An immersive, walkable 3D media store for your local media collection.
+
+</div>
+
+## Inside HomeBuster
+
+<img src="docs/images/store.png" width="100%" alt="HomeBuster Virtual Store">
+
+### Movie Collection
+
+<img src="docs/images/movies.png" width="100%" alt="HomeBuster Movie Collection">
+
+## Overview
 
 Browse movies, music, music videos and photos in a walkable 3D media store. HomeBuster indexes files in place and plays them locally. You can use the store offline. Nearby social sessions are optional.
 
